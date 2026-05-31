@@ -1,0 +1,15 @@
+{
+  "name": "mortgage-decision-record-audit-stream-reference",
+  "version": "0.1.0",
+  "description": "AGPL-3.0 reference implementation of the PropTech audit-stream. Runs the Pacific Coast Mortgage Holdings × VendorR LoanDecision v5.2 canonical trajectory end-to-end. 2 invariants: human-underwriter-required UNIVERSAL on every adverse-action-capable event (the only Suite vertical with universal-not-scoped rule) + ECOA Reg B 30-day adverse-action notice forward-wall-clock per 12 CFR §1002.9.",
+  "type": "module",
+  "main": "src/cli.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/cli.mjs"
+  },
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/mizcausevic-dev/mortgage-decision-record-audit-stream-reference",
+  "repository": { "type": "git", "url": "git+https://github.com/mizcausevic-dev/mortgage-decision-record-audit-stream-reference.git" },
+  "keywords": ["proptech", "audit-stream", "reference-implementation", "ecoa-reg-b", "respa", "fair-housing", "mortgage", "kinetic-gain-protocol-suite"]
+}
